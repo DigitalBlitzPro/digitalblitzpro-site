@@ -32,7 +32,7 @@ Owners and GMs of local pest control companies (usually 1–30 trucks, owner-run
 - If the gateway fails, stop and report. Don't publish a post without its photos, and never use another site's or a client's media library.
 
 **Infographics** (rendered by us, never by an image model, so the text is always right):
-- Write an HTML file using the brand system (navy `#07141c`, panels `#0d202c`, cyan `#00d4ff`, green/amber/red only for good/warn/bad; Bebas Neue headings, Public Sans text; 1200px wide; "DIGITAL BLITZ" wordmark bottom right with BLITZ in cyan; source line bottom left). Examples: `tools/infographic-examples/`.
+- Write an HTML file using the brand system (navy `#07141c`, panels `#0d202c`, cyan `#00d4ff`, green/amber/red only for good/warn/bad; Bebas Neue headings, Public Sans text; 1200px wide; the real Digital Blitz logo bottom right (`<img src="../../public/assets/logo-line.png">`, 44px tall — never type the name as a stand-in logo); source line bottom left). Examples: `tools/infographic-examples/`.
 - Render with `python3 tools/render.py in.html out.png` (Playwright + Chrome, 2x), then convert to WebP 1600 wide.
 - Look at every rendered image before using it: no clipped text, no overflow, numbers match the article.
 
