@@ -25,11 +25,13 @@ Owners and GMs of local pest control companies (usually 1–30 trucks, owner-run
 - Use the existing post `posts/pest-control-marketing-calendar-2027/` as the formatting reference.
 
 ## Images: 2–3 AI photos + 1–2 infographics per post
-**AI photos** (Vercel AI Gateway, team `digital-blitz`, model default `openai/gpt-image-2`, size `1536x1024`, quality `high`):
+**AI photos** (Netlify AI Gateway through our own private function on digitalblitzpro.com — Vercel is no longer used):
+- Get the key: Netlify connector `manage-env-vars` with `getAllEnvVars` on site `64ceaa6f-5bf1-4609-bfb6-64389692f6e8`, read `IMAGE_GEN_KEY`. Never print it in messages, logs or commits.
+- Generate: `python3 tools/gen_image.py "<prompt>" out.jpg` (needs `IMAGE_GEN_KEY` in the environment). It calls `POST https://digitalblitzpro.com/api/gen-image` (model `gpt-image-2`, 1536x1024, quality `medium`, about 25–30 s and ~4¢ each). Don't use quality `high`: it runs past Netlify's 60-second function limit.
 - Hero is required; 1–2 more inline photos placed in the relevant sections as `<figure><img ... loading="lazy"><figcaption>`.
 - Photorealistic, documentary/editorial style: pest techs, trucks, homes, owners, offices, inspection details, pests close-up. Plain navy uniforms. **No logos, no readable text, no brand names, no real people.** No gore. No children.
-- Convert to WebP (1536 wide, quality ~84) with a descriptive filename (e.g. `termite-swarmers-windowsill.webp`). Write real alt text.
-- If the gateway fails, stop and report. Don't publish a post without its photos, and never use another site's or a client's media library.
+- Convert to WebP (quality ~84) with a descriptive filename (e.g. `termite-swarmers-windowsill.webp`) and also save the hero as `.jpg` for the GBP post. Write real alt text.
+- If generation fails twice, stop and report. Don't publish a post without its photos, and never use another site's or a client's media library.
 
 **Infographics** (rendered by us, never by an image model, so the text is always right):
 - Write an HTML file using the brand system (navy `#07141c`, panels `#0d202c`, cyan `#00d4ff`, green/amber/red only for good/warn/bad; Bebas Neue headings, Public Sans text; 1200px wide; the real Digital Blitz logo bottom right (`<img src="../../public/assets/logo-line.png">`, 44px tall — never type the name as a stand-in logo); source line bottom left). Examples: `tools/infographic-examples/`.
@@ -48,7 +50,7 @@ Owners and GMs of local pest control companies (usually 1–30 trucks, owner-run
 - GHL location: **Digital Blitz** `SLKT3cS69kwK14GJePYt`
 - GBP account ID: `698ea266b450df0b28e477b0_SLKT3cS69kwK14GJePYt_14612810698247892844`
 - userId (Kenny): `AdYG3Nq0itL5ET1yLGnt`
-- Operation `create-post`: `type: "post"`, `status: "scheduled"`, `scheduleDate` = today at 10:15 America/Detroit if that's at least 30 minutes away, otherwise the next day at 10:15 (ISO with offset), `media: [{url: <live https URL of the hero or best photo, NOT an infographic>, type: "image/webp"}]` (use JPEG if GHL rejects WebP: keep a `.jpg` copy of the hero in the post's img folder for that), `gmbPostDetails: {gmbEventType: "STANDARD", actionType: "learn_more", url: <post URL + ?utm_source=google&utm_medium=organic&utm_campaign=gbp-post>}`.
+- Operation `create-post`: `type: "post"`, `status: "scheduled"`, `scheduleDate` = today at 10:15 America/Detroit if that's at least 30 minutes away, otherwise the next day at 10:15 (ISO with offset), `media: [{url: <live https URL of the hero .jpg>, type: "image/jpeg"}]`, `gmbPostDetails: {gmbEventType: "STANDARD", actionType: "learn_more", url: <post URL + ?utm_source=google&utm_medium=organic&utm_campaign=gbp-post>}`.
 - Copy: 700–1,200 characters, same topic as the post, 2–4 concrete takeaways with numbers, no hashtags, no phone numbers or URLs in the text (Google rejects them; the button carries the link), ends by pointing to the full post. Save it in `gbp.md` with the returned post ID.
 - Only after the blog post is live.
 
