@@ -17,7 +17,8 @@ Owners and GMs of local pest control companies (usually 1–30 trucks, owner-run
 2. Use live data: Semrush (keyword volume, CPC, SERP) through the Semrush connector, plus web search for primary sources (Google docs/announcements, NPMA/PPMA, university extension, PCT/PMP magazine, Ahrefs/BrightLocal/Whitespark studies, FTC/FCC for compliance topics).
 3. **Never invent a statistic.** Every number gets a source in the Sources list. If you can't verify it, cut it. Say "about" when data is estimated. State the data month for Semrush numbers.
 4. Minimum 5 credible sources. Paraphrase. Never copy more than a short phrase from any source.
-5. Things that change fast (Google features, LSA rules, AI search) must be checked against a source from the last 6 months.
+5. Translate study numbers for owners: drop method details that don't matter to them (sample filters like "English pages", dataset names), and say when a national stat overstates or understates what a local pest company will see.
+6. Things that change fast (Google features, LSA rules, AI search) must be checked against a source from the last 6 months.
 
 ## Post structure
 - `title` (≤ 70 chars ideal), `seo_title` (≤ 60), `description` (150–160), `dek` (1–2 sentences), `category` (one of: Seasonal planning, Google Maps, AI search, Google Ads & LSA, Reviews, Websites, Operations & follow-up), `date`, `updated`, `read_min` (words / 230, rounded), `hero{file,alt}`, 3 `faq` pairs (real questions owners search; answers 1–3 sentences).
