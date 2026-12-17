@@ -2,8 +2,8 @@
 image: pest-control-owner-planning-2027.webp
 cta: learn_more
 url: https://digitalblitzpro.com/blog/pest-control-marketing-calendar-2027?utm_source=google&utm_medium=organic&utm_campaign=gbp-post
-scheduled: 
-ghl_post_id: 
+scheduled: 2026-12-17T16:30:00-05:00
+ghl_post_id: 6b2447a78579560c3c8d2b1e
 ---
 Pest control owners: your busy season isn't a surprise, so don't market like it is.
 
