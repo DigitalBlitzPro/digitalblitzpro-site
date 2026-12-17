@@ -1,0 +1,32 @@
+# Topic queue (top unchecked first; reorder freely)
+
+- [x] 2027 pest control marketing calendar: start 90 days before the bugs (Dec 17, 2026)
+- [ ] Google Local Services Ads for pest control in 2027: how ranking works, disputing bad leads, budgets that hold
+- [ ] How pest control companies get named by ChatGPT, Gemini and Google AI answers (what they actually pull from)
+- [ ] Google Business Profile categories and services for pest control: the setup that wins the map
+- [ ] How many Google reviews you need to crack the map pack in your city (and review velocity vs total)
+- [ ] The real cost of a missed call in pest control (and how fast you need to answer)
+- [ ] City pages vs. doorway pages: how pest companies build location pages Google rewards
+- [ ] The anatomy of a termite page that ranks and books inspections
+- [ ] Negative keywords every pest control Google Ads account needs (DIY, jobs, products, free)
+- [ ] Pest control lead cost benchmarks: LSA vs Google Ads vs SEO vs lead sites
+- [ ] Should pest control companies show prices online? What the data says
+- [ ] Why pest control Google profiles get suspended (and how to avoid it)
+- [ ] Fighting spam listings on the map: keyword-stuffed names, fake locations, redressal
+- [ ] Call tracking without wrecking your NAP consistency
+- [ ] Selling mosquito programs online: recurring beats one-time
+- [ ] The fall rodent playbook: pages, ads and content that turn droppings into calls
+- [ ] Commercial pest control marketing: restaurants, property managers, warehouses
+- [ ] Bed bug marketing that respects privacy (and still gets calls)
+- [ ] Competing locally against Rollins, Rentokil-Terminix and PE-backed roll-ups
+- [ ] Technician-driven reviews: leaderboards, timing, and what to say at the door
+- [ ] Local link building for pest control: sponsorships, chambers, real estate agents
+- [ ] Neighbor marketing: turning one service visit into the next three on the street
+- [ ] Texting customers legally: A2P 10DLC, TCPA and consent for pest companies
+- [ ] Reactivating past customers: the cheapest leads you'll ever get
+- [ ] Photos and video on your Google profile: what actually moves rankings and calls
+- [ ] Tracking cost per booked job with FieldRoutes, PestPac, GorillaDesk and Jobber
+- [ ] Citations and listings in 2027: which still matter and why AI search cares
+- [ ] Website speed and mobile booking: where pest control sites lose calls
+- [ ] Annual plans vs. one-time treatments: marketing for recurring revenue
+- [ ] Termite season Google Ads: structuring campaigns for inspections, not "termite pictures"

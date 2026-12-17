@@ -1,0 +1,18 @@
+# Old WordPress addresses -> new pages (301 keeps Google rankings and old links working)
+/business-automation-followup/*   /missed-call-text-back   301
+/facebook-instagram-ads/*         /paid-ads                301
+/google-my-business-optimization/* /google-business-profile 301
+/google-ppc-lsa-ads/*             /paid-ads                301
+/services/*                       /#included               301
+/web-design/*                     /new-website             301
+/search-engine-optimization/*     /service-and-city-pages  301
+/sales-funnels/*                  /                        301
+/contact-us/*                     /about                   301
+/about-us/*                       /about                   301
+/pest-control-offer/*             /#pricing                301
+/blog-post-title/*                /                        301
+/privacy-policy/*                 /privacy                 301
+/terms-of-service/*               /terms                   301
+/terms-and-conditions/*           /terms                   301
+/sms-policy/*                     /sms-terms               301
+/wp-admin/*                       /                        301
