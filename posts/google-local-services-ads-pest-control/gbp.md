@@ -2,8 +2,8 @@
 image: pest-control-owner-answering-lsa-call.jpg
 cta: learn_more
 url: https://digitalblitzpro.com/blog/google-local-services-ads-pest-control?utm_source=google&utm_medium=organic&utm_campaign=gbp-post
-scheduled: (set when published: next 10:15 AM America/Detroit at least 30 min out)
-ghl_post_id: (not created yet)
+scheduled: 2026-12-18T10:15:00-05:00
+ghl_post_id: 6b2527cbb6f3692d3b20e2da
 ---
 Pest control owners: your Google Local Services Ads account is moving, and the rules changed.
 

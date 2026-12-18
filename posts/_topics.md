@@ -1,7 +1,7 @@
 # Topic queue (top unchecked first; reorder freely)
 
 - [x] 2027 pest control marketing calendar: start 90 days before the bugs (Dec 17, 2026)
-- [ ] Google Local Services Ads for pest control in 2027: how ranking works, disputing bad leads, budgets that hold
+- [x] Google Local Services Ads for pest control in 2027: how ranking works, disputing bad leads, budgets that hold (Dec 18, 2026)
 - [ ] How pest control companies get named by ChatGPT, Gemini and Google AI answers (what they actually pull from)
 - [ ] Google Business Profile categories and services for pest control: the setup that wins the map
 - [ ] How many Google reviews you need to crack the map pack in your city (and review velocity vs total)
@@ -30,3 +30,5 @@
 - [ ] Website speed and mobile booking: where pest control sites lose calls
 - [ ] Annual plans vs. one-time treatments: marketing for recurring revenue
 - [ ] Termite season Google Ads: structuring campaigns for inspections, not "termite pictures"
+- [ ] LSA moved to Performance Max: setting up a separate termite campaign with its own target cost per lead
+- [ ] Your Google business hours are costing you money: missed-call charges on LSA and what honest hours look like
