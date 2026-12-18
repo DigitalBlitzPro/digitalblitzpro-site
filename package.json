@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "openai": "^7.77.0"
+    "openai": "^7.77.0",
+    "@netlify/blobs": "^11.1.14"
   }
 }

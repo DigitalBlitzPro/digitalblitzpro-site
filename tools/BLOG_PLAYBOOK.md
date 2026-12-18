@@ -28,7 +28,7 @@ Owners and GMs of local pest control companies (usually 1–30 trucks, owner-run
 ## Images: 2–3 AI photos + 1–2 infographics per post
 **AI photos** (Netlify AI Gateway through our own private function on digitalblitzpro.com — Vercel is no longer used):
 - Get the key: Netlify connector `manage-env-vars` with `getAllEnvVars` on site `64ceaa6f-5bf1-4609-bfb6-64389692f6e8`, read `IMAGE_GEN_KEY`. Never print it in messages, logs or commits.
-- Generate: `python3 tools/gen_image.py "<prompt>" out.jpg` (needs `IMAGE_GEN_KEY` in the environment). It calls `POST https://digitalblitzpro.com/api/gen-image` (model `gpt-image-2`, 1536x1024, quality `medium`, about 25–30 s and ~4¢ each). Don't use quality `high`: it runs past Netlify's 60-second function limit.
+- Generate: `python3 tools/gen_image.py "<prompt>" out.jpg [quality]` (needs `IMAGE_GEN_KEY` in the environment). It starts a background job at `POST https://digitalblitzpro.com/api/gen-image` (model `gpt-image-2`, 1536x1024, quality `medium` by default) and polls `/api/gen-image-result` until the image is ready: about 25–30 s and ~4¢ at `medium`. `high` is allowed now (no 60-second limit; the job can run up to 15 minutes) but costs more, so use it only for the hero image.
 - Hero is required; 1–2 more inline photos placed in the relevant sections as `<figure><img ... loading="lazy"><figcaption>`.
 - Photorealistic, documentary/editorial style: pest techs, trucks, homes, owners, offices, inspection details, pests close-up. Plain navy uniforms. **No logos, no readable text, no brand names, no real people.** No gore. No children.
 - Convert to WebP (quality ~84) with a descriptive filename (e.g. `termite-swarmers-windowsill.webp`) and also save the hero as `.jpg` for the GBP post. Write real alt text.
