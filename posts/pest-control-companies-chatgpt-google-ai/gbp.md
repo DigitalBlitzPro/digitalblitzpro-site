@@ -2,8 +2,8 @@
 image: homeowner-asking-ai-about-ants.jpg
 cta: learn_more
 url: https://digitalblitzpro.com/blog/pest-control-companies-chatgpt-google-ai?utm_source=google&utm_medium=organic&utm_campaign=gbp-post
-scheduled: NOT YET - create after the blog post is live
-ghl_post_id: pending
+scheduled: 2026-12-21T10:15:00-05:00
+ghl_post_id: 6b29303bbc2c1f57507f25c0
 ---
 Pest control owners: when a homeowner asks ChatGPT who to call about ants, does it name you?
 
