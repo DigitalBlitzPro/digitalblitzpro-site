@@ -1,0 +1,20 @@
+{
+  "slug": "pest-control-companies-chatgpt-google-ai",
+  "title": "How Pest Control Companies Get Named by ChatGPT and Google AI",
+  "seo_title": "How Pest Control Companies Get Recommended by ChatGPT",
+  "description": "What ChatGPT, Gemini and Google's AI answers actually read before they name a pest control company, with pest-specific data and a fix list you can start today.",
+  "dek": "Each AI app reads different things before it names a pest company. Here's what they pull from, and the order to fix it in.",
+  "category": "AI search",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "read_min": 6,
+  "hero": {
+    "file": "homeowner-asking-ai-about-ants.webp",
+    "alt": "Homeowner leaning on a kitchen counter at dusk looking at her phone while a trail of ants crosses the countertop toward a sugar jar"
+  },
+  "faq": [
+    ["How do I get my pest control company recommended by ChatGPT?", "Get listed and accurate on the sites it cites for pest control, like Expertise.com, Angi and BBB, and build a clear page for each main service and town. Make sure your site doesn't block OAI-SearchBot. Nobody can guarantee a mention."],
+    ["Does ChatGPT use Google reviews?", "OpenAI doesn't publish a full list of its review sources. In one September 2026 study of pest control answers, about 36% of the company cards ChatGPT showed linked to Yelp, so your Yelp page matters along with your Google reviews."],
+    ["Do I need special code or an llms.txt file to show up in Google's AI answers?", "No. Google says there's no special markup for its AI features and that Search ignores llms.txt files. Your pages need to be indexed, eligible to show a snippet, and useful."]
+  ]
+}
