@@ -3,7 +3,7 @@
 - [x] 2027 pest control marketing calendar: start 90 days before the bugs (Dec 17, 2026)
 - [x] Google Local Services Ads for pest control in 2027: how ranking works, disputing bad leads, budgets that hold (Dec 18, 2026)
 - [x] How pest control companies get named by ChatGPT, Gemini and Google AI answers (what they actually pull from) (Dec 21, 2026)
-- [ ] Google Business Profile categories and services for pest control: the setup that wins the map
+- [x] Google Business Profile categories and services for pest control: the setup that wins the map (Dec 23, 2026)
 - [ ] How many Google reviews you need to crack the map pack in your city (and review velocity vs total)
 - [ ] The real cost of a missed call in pest control (and how fast you need to answer)
 - [ ] City pages vs. doorway pages: how pest companies build location pages Google rewards
@@ -34,3 +34,5 @@
 - [ ] Your Google business hours are costing you money: missed-call charges on LSA and what honest hours look like
 - [ ] Getting on the "best pest control" lists: Expertise.com, Angi, BBB and who decides
 - [ ] Yelp for pest control in 2027: why ChatGPT shows it and what you can do without asking for reviews
+- [ ] Re-verification survival guide: what to do when a Google profile edit triggers video verification for a pest company
+- [ ] Wildlife vs. pest control on Google: when to run a second profile or category for nuisance wildlife work
