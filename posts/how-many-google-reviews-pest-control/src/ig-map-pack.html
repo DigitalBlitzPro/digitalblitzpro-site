@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;background:#07141c;color:#e6eef4;font:18px/1.35 "Public Sans",sans-serif;padding:56px 56px 44px}
+.k{font:700 15px/1 "Public Sans";letter-spacing:.16em;text-transform:uppercase;color:#00d4ff}
+h1{font:400 76px/.92 "Bebas Neue";margin:14px 0 10px}
+.sub{color:#9bb0bf;font-size:21px;max-width:1000px;margin-bottom:28px}
+.sub b{color:#e6eef4}
+.hd,.r{display:grid;grid-template-columns:190px 130px 130px 130px 1fr;gap:14px;align-items:center}
+.hd{color:#9bb0bf;font:700 13px/1.2 "Public Sans";letter-spacing:.12em;text-transform:uppercase;padding-bottom:10px;border-bottom:1px solid rgba(226,234,242,.16)}
+.r{padding:11px 0;border-bottom:1px solid rgba(226,234,242,.07)}
+.city{font-weight:700;font-size:21px}
+.c{font:400 32px/1 "Bebas Neue";letter-spacing:.02em;text-align:center;background:#0d202c;border-radius:6px;padding:8px 0}
+.c.low{color:#ffb020;border:1px solid rgba(255,176,32,.45)}
+.most{font-size:17px;color:#9bb0bf}
+.most b{font:400 30px/1 "Bebas Neue";color:#e6eef4;letter-spacing:.02em;margin-right:6px}
+.tag{display:inline-block;font:700 12px/1 "Public Sans";letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:5px 7px;margin-left:6px;vertical-align:3px}
+.in{background:rgba(46,204,113,.16);color:#2ecc71}
+.out{background:rgba(255,92,92,.16);color:#ff6b6b}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.tiles div{background:#0d202c;border:1px solid rgba(226,234,242,.12);border-radius:10px;padding:16px 18px;font-size:17px;color:#9bb0bf}
+.tiles b{display:block;font:400 48px/1 "Bebas Neue";color:#00d4ff;margin-bottom:6px}
+.legend{margin-top:14px;font-size:15px;color:#9bb0bf}
+.legend span{color:#ffb020;font-weight:700}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;color:#9bb0bf;font-size:15px}
+.brand{height:44px;width:auto;flex:none;margin-left:24px}
+</style></head><body>
+<div class="k">What we saw on the map</div>
+<h1>More reviews help. They don't guarantee a top-3 spot.</h1>
+<p class="sub">Google Maps results for <b>"pest control"</b> in eight U.S. cities, searched from one point near each city center. Review counts for the top 3, and where the most-reviewed company in the top 10 landed.</p>
+<div class="hd"><div>City</div><div style="text-align:center">#1</div><div style="text-align:center">#2</div><div style="text-align:center">#3</div><div>Most-reviewed in top 10</div></div>
+<div id="rows"></div>
+<p class="legend"><span>Amber</span> = a top-3 profile with fewer than 50 reviews.</p>
+<div class="tiles">
+<div><b>4 of 8</b>cities where the most-reviewed company made the top 3</div>
+<div><b>8 of 24</b>top-3 spots held by profiles with under 50 reviews</div>
+<div><b>4.6+</b>star rating on every top-3 profile that had a rating</div>
+</div>
+<div class="foot"><span>Source: Google Maps results via DataForSEO, December 25, 2026. One search point per city; results shift with the searcher's location.</span><img class="brand" src="../../../public/assets/logo-line.png" alt="Digital Blitz"></div>
+<script>
+const d=[["Tampa",357,0,1340,3016,6],["Charlotte",6430,182,0,6430,1],["Columbus",379,195,17,379,1],["Boise",153,2,7,846,10],["Knoxville",84,125,1958,1958,3],["Mesa",14,348,427,3494,4],["Lafayette",0,638,1394,1394,3],["Allentown",1,116,786,807,5]];
+const f=n=>n.toLocaleString('en-US');
+document.getElementById('rows').innerHTML=d.map(x=>`<div class="r"><div class="city">${x[0]}</div>${[x[1],x[2],x[3]].map(n=>`<div class="c${n<50?' low':''}">${f(n)}</div>`).join('')}<div class="most"><b>${f(x[4])}</b>reviews, #${x[5]}<span class="tag ${x[5]<=3?'in':'out'}">${x[5]<=3?'in top 3':'missed top 3'}</span></div></div>`).join('');
+</script>
+</body></html>
