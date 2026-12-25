@@ -2,8 +2,8 @@
 image: technician-asking-homeowner-for-google-review.jpg
 cta: learn_more
 url: https://digitalblitzpro.com/blog/how-many-google-reviews-pest-control?utm_source=google&utm_medium=organic&utm_campaign=gbp-post
-scheduled: PENDING
-ghl_post_id: PENDING
+scheduled: 2026-12-25T10:15:00-05:00
+ghl_post_id: 6b2e522581934f801545f778
 ---
 Pest control owners: how many Google reviews do you need to make the top 3 on the map? There's no round number.
 
