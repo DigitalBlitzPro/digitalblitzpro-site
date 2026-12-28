@@ -5,7 +5,7 @@
 - [x] How pest control companies get named by ChatGPT, Gemini and Google AI answers (what they actually pull from) (Dec 21, 2026)
 - [x] Google Business Profile categories and services for pest control: the setup that wins the map (Dec 23, 2026)
 - [x] How many Google reviews you need to crack the map pack in your city (and review velocity vs total) (Dec 25, 2026)
-- [ ] The real cost of a missed call in pest control (and how fast you need to answer)
+- [x] The real cost of a missed call in pest control (and how fast you need to answer) (Dec 28, 2026)
 - [ ] City pages vs. doorway pages: how pest companies build location pages Google rewards
 - [ ] The anatomy of a termite page that ranks and books inspections
 - [ ] Negative keywords every pest control Google Ads account needs (DIY, jobs, products, free)
@@ -38,3 +38,5 @@
 - [ ] Wildlife vs. pest control on Google: when to run a second profile or category for nuisance wildlife work
 - [ ] Tech review programs after Google's April 2026 staff rules: what you can still do (no quotas, no name requests) and how to track by route
 - [ ] Replying to 1-star pest control reviews: what to say, what to report, and what the FTC calls review suppression
+- [ ] After-hours calls in pest control: answering service vs. on-call cell vs. AI receptionist (what callers accept, what it costs)
+- [ ] Measuring your real answer rate: a monthly missed-call report from your phone system and FieldRoutes/PestPac
