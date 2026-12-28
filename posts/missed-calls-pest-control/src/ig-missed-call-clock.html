@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;background:#07141c;color:#e6eef4;font:18px/1.4 "Public Sans",sans-serif;padding:56px 56px 44px}
+.k{font:700 15px/1 "Public Sans";letter-spacing:.16em;text-transform:uppercase;color:#00d4ff}
+h1{font:400 78px/.92 "Bebas Neue";margin:14px 0 10px}
+.sub{color:#9bb0bf;font-size:21px;max-width:1000px;margin-bottom:30px}
+.sub b{color:#e6eef4}
+.line{position:relative;padding-left:0}
+.row{display:grid;grid-template-columns:200px 36px 1fr;gap:18px;align-items:stretch;margin-bottom:14px}
+.t{font:400 46px/1 "Bebas Neue";color:#00d4ff;text-align:right;padding-top:16px}
+.t small{display:block;font:600 14px/1.3 "Public Sans";color:#9bb0bf;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
+.dot{position:relative}
+.dot:before{content:"";position:absolute;left:16px;top:0;bottom:-14px;width:4px;background:rgba(0,212,255,.25)}
+.row:last-child .dot:before{bottom:50%}
+.dot i{position:absolute;left:6px;top:22px;width:24px;height:24px;border-radius:50%;background:#07141c;border:4px solid #00d4ff}
+.card{background:#0d202c;border:1px solid rgba(226,234,242,.12);border-radius:12px;padding:16px 22px}
+.card h2{font:400 32px/1 "Bebas Neue";letter-spacing:.02em;margin-bottom:6px}
+.card p{color:#b9c8d3;font-size:18px}
+.card p b{color:#e6eef4}
+.good{border-left:4px solid #2ecc71}.good i{border-color:#2ecc71}
+.warnc{border-left:4px solid #ffb020}
+.bad{border-left:4px solid #ff4d4d}
+.tag{display:inline-block;font:700 12px/1 "Public Sans";letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:5px;margin-left:8px;vertical-align:4px}
+.tg{background:rgba(46,204,113,.15);color:#2ecc71}.tw{background:rgba(255,176,32,.15);color:#ffb020}.tb{background:rgba(255,77,77,.15);color:#ff4d4d}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:24px;color:#9bb0bf;font-size:15px}
+.brand{height:44px;width:auto;flex:none;margin-left:24px}
+</style></head><body>
+<div class="k">Response targets</div>
+<h1>The missed-call clock</h1>
+<p class="sub">From the first ring, the homeowner is deciding whether to wait for you or call the next company on the map. <b>Here's what happens, and what you should do, at each step.</b></p>
+<div class="line">
+<div class="row"><div class="t">0 sec<small>Phone rings</small></div><div class="dot"><i></i></div><div class="card warnc"><h2>Nobody picks up<span class="tag tw">Risk</span></h2><p>Only <b>about 15% of callers</b> leave a voicemail after a missed call. The other 85% are names you'll never see.</p></div></div>
+<div class="row"><div class="t">20 sec<small>Still ringing</small></div><div class="dot"><i></i></div><div class="card bad"><h2>The LSA meter starts<span class="tag tb">Cost</span></h2><p>On Local Services Ads, an unanswered call <b>during your business hours</b> can now be billed as a lead once the caller passes 20 seconds.</p></div></div>
+<div class="row"><div class="t">1 min<small>Target</small></div><div class="dot"><i></i></div><div class="card good"><h2>Automatic text goes out<span class="tag tg">Do this</span></h2><p>"Sorry we missed you. Are you calling about a pest problem at your home? Reply here and we'll get you scheduled."</p></div></div>
+<div class="row"><div class="t">5 min<small>Target</small></div><div class="dot"><i></i></div><div class="card good"><h2>A person calls back<span class="tag tg">Do this</span></h2><p>In season, a real callback within minutes. <b>The caller is often still searching</b> and hasn't booked anyone yet.</p></div></div>
+<div class="row"><div class="t">Same day<small>Last real chance</small></div><div class="dot"><i></i></div><div class="card warnc"><h2>Callback before close<span class="tag tw">Minimum</span></h2><p>Nearly all the callbacks that happen at all happen <b>within 24 hours</b>. After that, they mostly don't.</p></div></div>
+<div class="row"><div class="t">48 hrs<small>Too late</small></div><div class="dot"><i></i></div><div class="card bad"><h2>Most never get a call<span class="tag tb">Typical</span></h2><p><b>69% of missed calls</b> to small businesses got no callback within 48 hours.</p></div></div>
+</div>
+<div class="foot"><span>Sources: Quo call data (2026); Google LSA lead rules. Targets: Digital Blitz recommendations.</span><img class="brand" src="../../../public/assets/logo-line.png" alt="Digital Blitz"></div>
+</body></html>
