@@ -6,7 +6,7 @@
 - [x] Google Business Profile categories and services for pest control: the setup that wins the map (Dec 23, 2026)
 - [x] How many Google reviews you need to crack the map pack in your city (and review velocity vs total) (Dec 25, 2026)
 - [x] The real cost of a missed call in pest control (and how fast you need to answer) (Dec 28, 2026)
-- [ ] City pages vs. doorway pages: how pest companies build location pages Google rewards
+- [x] City pages vs. doorway pages: how pest companies build location pages Google rewards (Dec 30, 2026)
 - [ ] The anatomy of a termite page that ranks and books inspections
 - [ ] Negative keywords every pest control Google Ads account needs (DIY, jobs, products, free)
 - [ ] Pest control lead cost benchmarks: LSA vs Google Ads vs SEO vs lead sites
@@ -40,3 +40,5 @@
 - [ ] Replying to 1-star pest control reviews: what to say, what to report, and what the FTC calls review suppression
 - [ ] After-hours calls in pest control: answering service vs. on-call cell vs. AI receptionist (what callers accept, what it costs)
 - [ ] Measuring your real answer rate: a monthly missed-call report from your phone system and FieldRoutes/PestPac
+- [ ] Pruning old copy-paste city pages: which to rewrite, merge or redirect (with a traffic and call check)
+- [ ] Town-plus-service pages ("termite control in Brandon"): when a city page should split, and when it's cannibalizing your main service page
