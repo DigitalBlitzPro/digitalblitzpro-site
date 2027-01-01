@@ -7,7 +7,7 @@
 - [x] How many Google reviews you need to crack the map pack in your city (and review velocity vs total) (Dec 25, 2026)
 - [x] The real cost of a missed call in pest control (and how fast you need to answer) (Dec 28, 2026)
 - [x] City pages vs. doorway pages: how pest companies build location pages Google rewards (Dec 30, 2026)
-- [ ] The anatomy of a termite page that ranks and books inspections
+- [x] The anatomy of a termite page that ranks and books inspections (Jan 1, 2027)
 - [ ] Negative keywords every pest control Google Ads account needs (DIY, jobs, products, free)
 - [ ] Pest control lead cost benchmarks: LSA vs Google Ads vs SEO vs lead sites
 - [ ] Should pest control companies show prices online? What the data says
@@ -42,3 +42,5 @@
 - [ ] Measuring your real answer rate: a monthly missed-call report from your phone system and FieldRoutes/PestPac
 - [ ] Pruning old copy-paste city pages: which to rewrite, merge or redirect (with a traffic and call check)
 - [ ] Town-plus-service pages ("termite control in Brandon"): when a city page should split, and when it's cannibalizing your main service page
+- [ ] Real estate termite work: winning WDI/NPMA-33 inspections from agents (turnaround, ordering, agent pages)
+- [ ] "Termites or flying ants?" identification pages: catching cheap swarm-season searches and turning them into inspections
